@@ -18,7 +18,7 @@ a {
 }
 
 nav { margin: 1em 0; }
-nav a, h1 span, #cv a { white-space: nowrap; }
+nav a, h1 span { white-space: nowrap; }
 p, li { text-wrap: pretty; }
 
 h2 {
